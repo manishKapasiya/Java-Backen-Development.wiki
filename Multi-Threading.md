@@ -24,8 +24,8 @@ FIFO	Low throughput
 	Time consuming for smaller processes
 ![Round_Robin](https://photos.app.goo.gl/aigQX6c1s1FBnf3d7)
 
-Q5) Which scheduling algorithm does JVM uses?
-Q6) Race condition in Multi-threading?
-Q7) Multi-tasking vs Parallelism?
-Q8) Critical section
-Q9) Volatile?
+## Q5) Which scheduling algorithm does JVM uses?
+## Q6) Race condition in Multi-threading?
+## Q7) Multi-tasking vs Parallelism?
+## Q8) Critical section
+## Q9) Volatile?
