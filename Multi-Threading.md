@@ -6,6 +6,8 @@ can be other scenarios where this method can be overrriden. That's why this is d
 Ans) A normal variable will be read and write to the thread local storage, where as static variables will be common to all those threads which have same context ,
 otherwise use volatile to share common variables among different threads running on different context.
 
+![Thread Context](https://photos.app.goo.gl/YKvReS3QKFT1m2Cj6)
+
 ## Q3) Context Switching?
 Ans) A context switch is the process of storing the state of a process or thread, so that it can be restored and resume execution at a later point.
 There are three potential triggers for a context switch:
@@ -20,6 +22,7 @@ Fairness : Equal time (quantum)	Larger waiting time
 FIFO	Low throughput
 	Gant chart too big for smaller processes
 	Time consuming for smaller processes
+![Round_Robin](https://photos.app.goo.gl/aigQX6c1s1FBnf3d7)
 
 Q5) Which scheduling algorithm does JVM uses?
 Q6) Race condition in Multi-threading?
