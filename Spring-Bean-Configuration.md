@@ -12,3 +12,5 @@
     (DetectiveService)context.get("simpleDetectiveService");
 
 ##The Annotations
+
+![Annotations](336364_2_En_2_Fig12_HTML.jpg)
