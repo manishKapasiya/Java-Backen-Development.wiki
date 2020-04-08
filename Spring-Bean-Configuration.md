@@ -11,6 +11,10 @@
 (2)DetectiveService detectiveService =
     (DetectiveService)context.get("simpleDetectiveService");
 
-##The Annotations
+## The Annotations
 ![Annotations](https://github.com/manishKapasiya/Java-Backen-Development/blob/master/336364_2_En_2_Fig12_HTML.jpg)
+
+* Annotations that appear only in (and on) classes annotated with @Configuration are infrastructure specific; they define the configuration resources, the components, and their scope.
+* Behavioral annotations are annotations that define behavior of a bean.
+
 
