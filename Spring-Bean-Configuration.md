@@ -13,4 +13,6 @@
 
 ##The Annotations
 
-![Annotations](https://github.com/manishKapasiya/Java-Backen-Development/master/336364_2_En_2_Fig12_HTML.jpg)
+![Annotations](https://github.com/manishKapasiya/Java-Backen-Development/blob/master/336364_2_En_2_Fig12_HTML.jpg)
+
+https://github.com/manishKapasiya/Java-Backen-Development/blob/master/336364_2_En_2_Fig12_HTML.jpg
